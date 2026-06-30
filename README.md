@@ -5,9 +5,13 @@ Full-stack software engineer with 3.5+ years of professional experience building
 ## 🛠️ Toolkit
 
 **Languages:** JavaScript, TypeScript, Python, SQL, HTML/CSS
+
 **Frameworks & Libraries:** React, Node.js, Tailwind CSS
+
 **Databases:** MySQL, SQLite
+
 **Cloud & DevOps:** AWS (EC2, RDS, S3, CloudWatch), Docker, Git
+
 **Monitoring:** Dynatrace
 
 ## 📌 Featured Projects
